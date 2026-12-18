@@ -1,6 +1,6 @@
 {
   "defcon": 5,
   "spiking": [],
-  "fails": 2,
-  "warned_down": false
+  "fails": 3,
+  "warned_down": true
 }
